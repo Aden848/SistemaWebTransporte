@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <title>Formulario | Gestión de Transporte</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <header>
+       <h1>Sistema Web de Gestión de Transporte</h1>
+
+       <nav>
+    <a href="index.html">Inicio</a>
+    <a href="informacion.html">Servicios</a>
+    <a href="formulario.html">Solicitar Transporte</a>
+</nav>
+    </header>
+
+    <main>
+
+        <section class="formulario">
+           <h2>Solicitud de Transporte</h2>
+           <form>
+
+    <label for="nombre">Nombre completo:</label>
+    <input type="text" id="nombre" name="nombre">
+
+    <label for="telefono">Teléfono:</label>
+    <input type="tel" id="telefono" name="telefono">
+
+    <label for="correo">Correo electrónico:</label>
+    <input type="email" id="correo" name="correo">
+
+    <label for="servicio">Tipo de servicio:</label>
+    <select id="servicio" name="servicio">
+        <option>Transporte empresarial</option>
+        <option>Transporte de empleados</option>
+        <option>Traslado particular</option>
+        <option>Traslado programado</option>
+    </select>
+
+    <label for="origen">Lugar de origen:</label>
+    <input type="text" id="origen" name="origen">
+
+    <label for="destino">Lugar de destino:</label>
+    <input type="text" id="destino" name="destino">
+
+    <label for="fecha">Fecha del servicio:</label>
+    <input type="date" id="fecha" name="fecha">
+
+    <label for="hora">Hora:</label>
+    <input type="time" id="hora" name="hora">
+
+    <label for="mensaje">Información adicional:</label>
+    <textarea id="mensaje" name="mensaje" rows="5"></textarea>
+
+    <button type="button">Solicitar Transporte</button>
+
+</form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto Final - Fase 1</p>
+    </footer>
+
+</body>
+</html>
